@@ -1,0 +1,47 @@
+{
+    "indexes": [
+        {
+            "collectionGroup": "medicine_records",
+            "queryScope": "COLLECTION",
+            "fields": [
+                {
+                    "fieldPath": "userId",
+                    "order": "ASCENDING"
+                },
+                {
+                    "fieldPath": "scheduledTime",
+                    "order": "ASCENDING"
+                }
+            ]
+        },
+        {
+            "collectionGroup": "medicine_records",
+            "queryScope": "COLLECTION",
+            "fields": [
+                {
+                    "fieldPath": "userId",
+                    "order": "ASCENDING"
+                },
+                {
+                    "fieldPath": "takenAt",
+                    "order": "DESCENDING"
+                }
+            ]
+        },
+        {
+            "collectionGroup": "medicine_records",
+            "queryScope": "COLLECTION",
+            "fields": [
+                {
+                    "fieldPath": "medicineId",
+                    "order": "ASCENDING"
+                },
+                {
+                    "fieldPath": "scheduledTime",
+                    "order": "ASCENDING"
+                }
+            ]
+        }
+    ],
+    "fieldOverrides": []
+}

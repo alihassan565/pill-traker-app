@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "235350078498",
+    "project_id": "pilltrackerapp-1e2dc",
+    "storage_bucket": "pilltrackerapp-1e2dc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:235350078498:android:531231f91761c35e3a067b",
+        "android_client_info": {
+          "package_name": "com.example.medicine_tracker_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCByZEGhYEo6jItNwCOUe7TKFXg1eZ-NcY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
